@@ -20,18 +20,18 @@ Visit the project's [GitHub Releases Page](https://github.com/marchfun1/SUMA-Rem
   - The wizard also supports custom shortcuts for "Full Edition", "Client Connector Only", and "Host Server Only".
 - **Linux Server / Compute Node CLI Edition (Headless)**:
   - Download the archive matching your target CPU architecture from GitHub Releases: `SUMA-Remote-AI-Bridge_<version>_Beta-linux-amd64.tar.gz` or `SUMA-Remote-AI-Bridge_<version>_Beta-linux-arm64.tar.gz`.
-  - Or download directly in your Linux terminal using `wget` or `curl` (using `0.3.6.0 Beta` amd64 as an example):
+  - Or download directly in your Linux terminal using `wget` or `curl` (using `0.5.0.0 Beta` amd64 as an example):
     ```bash
     # Download with wget
-    wget "https://github.com/marchfun1/SUMA-Remote-AI-Bridge/releases/download/0360/SUMA-Remote-AI-Bridge_0.3.6.0_Beta-linux-amd64.tar.gz"
+    wget "https://github.com/marchfun1/SUMA-Remote-AI-Bridge/releases/download/0500/SUMA-Remote-AI-Bridge_0.5.0.0_Beta-linux-amd64.tar.gz"
 
     # Or download with curl
-    curl -L -O "https://github.com/marchfun1/SUMA-Remote-AI-Bridge/releases/download/0360/SUMA-Remote-AI-Bridge_0.3.6.0_Beta-linux-amd64.tar.gz"
+    curl -L -O "https://github.com/marchfun1/SUMA-Remote-AI-Bridge/releases/download/0500/SUMA-Remote-AI-Bridge_0.5.0.0_Beta-linux-amd64.tar.gz"
     ```
   - Extract the archive and install the binary with executable permissions:
     ```bash
-    tar -zxvf SUMA-Remote-AI-Bridge_0.3.6.0_Beta-linux-amd64.tar.gz
-    cd SUMA-Remote-AI-Bridge_0.3.6.0_Beta-linux-amd64
+    tar -zxvf SUMA-Remote-AI-Bridge_0.5.0.0_Beta-linux-amd64.tar.gz
+    cd SUMA-Remote-AI-Bridge_0.5.0.0_Beta-linux-amd64
     sudo install -m 755 suma-ai-bridge /usr/local/bin/suma-ai-bridge
     ```
 

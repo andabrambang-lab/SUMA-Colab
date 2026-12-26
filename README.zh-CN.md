@@ -20,18 +20,18 @@ SUMA 远端 AI 桥接器（SUMA Remote AI Bridge）是一套高效、安全的�
   - 安装向导亦提供「完整版」、「客户端连线专用」、「主机端分享专用」之弹性模式快捷方式建立。
 - **Linux 伺服器 / 运算节点 CLI 版 (Headless)**：
   - 前往 GitHub Releases 下载对应架构的压缩档：`SUMA-Remote-AI-Bridge_<版本号>_Beta-linux-amd64.tar.gz` 或 `SUMA-Remote-AI-Bridge_<版本号>_Beta-linux-arm64.tar.gz`。
-  - 亦可直接在 Linux 终端机中使用 `wget` 或 `curl` 指令下载（以 `0.3.6.0 Beta` amd64 为例）：
+  - 亦可直接在 Linux 终端机中使用 `wget` 或 `curl` 指令下载（以 `0.5.0.0 Beta` amd64 为例）：
     ```bash
     # 使用 wget 下载
-    wget "https://github.com/marchfun1/SUMA-Remote-AI-Bridge/releases/download/0360/SUMA-Remote-AI-Bridge_0.3.6.0_Beta-linux-amd64.tar.gz"
+    wget "https://github.com/marchfun1/SUMA-Remote-AI-Bridge/releases/download/0500/SUMA-Remote-AI-Bridge_0.5.0.0_Beta-linux-amd64.tar.gz"
 
     # 或使用 curl 下载
-    curl -L -O "https://github.com/marchfun1/SUMA-Remote-AI-Bridge/releases/download/0360/SUMA-Remote-AI-Bridge_0.3.6.0_Beta-linux-amd64.tar.gz"
+    curl -L -O "https://github.com/marchfun1/SUMA-Remote-AI-Bridge/releases/download/0500/SUMA-Remote-AI-Bridge_0.5.0.0_Beta-linux-amd64.tar.gz"
     ```
   - 解压缩至系统目录并赋予执行权限：
     ```bash
-    tar -zxvf SUMA-Remote-AI-Bridge_0.3.6.0_Beta-linux-amd64.tar.gz
-    cd SUMA-Remote-AI-Bridge_0.3.6.0_Beta-linux-amd64
+    tar -zxvf SUMA-Remote-AI-Bridge_0.5.0.0_Beta-linux-amd64.tar.gz
+    cd SUMA-Remote-AI-Bridge_0.5.0.0_Beta-linux-amd64
     sudo install -m 755 suma-ai-bridge /usr/local/bin/suma-ai-bridge
     ```
 
